@@ -1,0 +1,24 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "KursUz — Установить зависимости",
+      "type": "shell",
+      "command": "npm.cmd ci",
+      "problemMatcher": []
+    },
+    {
+      "label": "KursUz — Открыть сайт",
+      "type": "shell",
+      "command": "npm.cmd run dev",
+      "problemMatcher": []
+    },
+    {
+      "label": "KursUz — Собрать для GitHub Pages",
+      "type": "shell",
+      "command": "npm.cmd run build",
+      "group": "build",
+      "problemMatcher": "$tsc"
+    }
+  ]
+}

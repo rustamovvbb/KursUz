@@ -1,0 +1,16 @@
+name = "kursuz-api"
+main = "index.ts"
+compatibility_date = "2026-05-15"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+FRONTEND = "https://YOUR_LOGIN.github.io"
+VAPID_SUBJECT = "https://YOUR_LOGIN.github.io/YOUR_REPOSITORY/"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "kursuz-db"
+database_id = "REPLACE_WITH_D1_ID"
+
+[triggers]
+crons = ["15 19,4,11,13 * * *"]
